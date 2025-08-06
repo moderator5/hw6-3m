@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.header {
+  padding: 20px 0;
+  text-align: center;
+  background-color: #007bff;
+  color: #fff;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-6 {
+  width: 50%;
+  padding: 0 15px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+
+.currency__select {
+  padding: 10px 15px;
+  outline: none;
+  border: 1px solid #ced4da;
+  border-radius: 7px;
+}
+
+.currency__input {
+  padding: 10px 15px;
+  outline: none;
+  border: 1px solid #ced4da;
+  border-radius: 7px;
+}
+
+.currency {
+  margin-top: 50px;
+}
+
+.currency__btn {
+  padding: 10px 25px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  display: block;
+  margin: 15px auto;
+  font-size: 19px;
+}
+
+.header h2 {
+  font-size: 25px;
+}
+
+.currency__buttons{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 30px;
+}
+
+.currency__btn{
+  margin: 15px 0;
+}
+
+ul{
+  text-align: center;
+  color: aqua;
+}
+
+p{
+  text-align: center;
+  color: chartreuse;
+  
+  
+}
+
+body{
+  background: #2A7B9B;;
+  background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(0, 0, 0, 1) 50%, rgba(113, 208, 205, 1) 70%, rgba(237, 83, 227, 1) 100%);
+}
+
+#clearHistory {
+  background-color: black;
+}
+
+#clearHistory:hover {
+  background-color: red;
+}
